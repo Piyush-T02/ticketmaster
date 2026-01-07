@@ -1,0 +1,84 @@
+[0mTicketMaster -> Array
+(
+    [psw] => Array
+        (
+            [current_country] => US
+            [next_page_url] => 0
+            [last_city_id] => 11896
+            [latlong] => 38.6270025000, -90.1994042000
+            [current_page_number] => 4
+        )
+
+    [affiliate] => Array
+        (
+            [id] => 21
+            [affiliate] => TicketMaster
+            [affiliate_code] => 1339408
+            [date_updated] => 2020-01-09 17:25:30
+            [track_url] => https://developer-acct.ticketmaster.com/user/12216/app-detail/6ec8588e-e3d6-4b6d-bed1-7a51f62ec979
+            [api_url] => https://app.ticketmaster.com/discovery/v2/events.json?countryCode=US&apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT
+            [psw] => 
+            [facebook_id] => 
+            [organizer_id] => 
+        )
+
+    [config] => Array
+        (
+            [token] => KfwQ6e61iHNALxEOBId68G21GVaugDyT
+        )
+
+)
+[0m
+-------> last citie id is -> 11896 
+[0mCities -> 5[0m
+
+ in loop next last city id storing is -> 11897
+
+ country is supporting by ticketmaster  -> Coquille   
+[0mProcessing -> 
+Coquille, OR, United States  -> 43.1770544000, -124.1876075000
+[0m
+ -------> fetching url is -> http://app.ticketmaster.com/discovery/v2/events.json?apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT&size=200&latlong=43.1770544000,-124.1876075000
+[0m Events count is  -> 0[0m
+
+ finising....next page is not present
+ in loop next last city id storing is -> 11898
+
+ country is supporting by ticketmaster  -> Algoma-WI   
+[0mProcessing -> 
+Algoma, WI, United States  -> 44.6088884000, -87.4325891000
+[0m
+ -------> fetching url is -> http://app.ticketmaster.com/discovery/v2/events.json?apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT&size=200&latlong=44.6088884000,-87.4325891000
+[0m Events count is  -> 0[0m
+
+ finising....next page is not present
+ in loop next last city id storing is -> 11900
+
+ country is supporting by ticketmaster  -> Manhasset   
+[0mProcessing -> 
+Manhasset, NY, United States  -> 40.7978787000, -73.6995749000
+[0m
+ -------> fetching url is -> http://app.ticketmaster.com/discovery/v2/events.json?apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT&size=200&latlong=40.7978787000,-73.6995749000
+[0m Events count is  -> 0[0m
+
+ finising....next page is not present
+ in loop next last city id storing is -> 11901
+
+ country is supporting by ticketmaster  -> Palmetto-FL   
+[0mProcessing -> 
+Palmetto, FL, United States  -> 27.5214269000, -82.5723193000
+[0m
+ -------> fetching url is -> http://app.ticketmaster.com/discovery/v2/events.json?apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT&size=200&latlong=27.5214269000,-82.5723193000
+[0m Events count is  -> 0[0m
+
+ finising....next page is not present
+ in loop next last city id storing is -> 11902
+
+ country is supporting by ticketmaster  -> Wiesbaden   
+[0mProcessing -> 
+Wiesbaden, HE, Germany  -> 50.0782184000, 8.2397608000
+[0m
+ -------> fetching url is -> http://app.ticketmaster.com/discovery/v2/events.json?apikey=KfwQ6e61iHNALxEOBId68G21GVaugDyT&size=200&latlong=50.0782184000,8.2397608000
+[0m Events count is  -> 0[0m
+
+ finising....next page is not present[0mStatus -> Process finished[0m
